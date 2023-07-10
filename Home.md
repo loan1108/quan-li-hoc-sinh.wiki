@@ -342,6 +342,15 @@ RESET PASSWORD
     font-size: 35px;
 
 }
-3.
+3. js file 
+function generateOTP() {
+    let string = `0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`;
+    let OTP = '';
+    let len = string.length;
+    for (let i = 0; i < 6; i++) {
+        OTP += string[Math.floor(Math.random() * len)];
+    }
+    return OTP;
+}
 
 
